@@ -36,4 +36,4 @@ jobs:
           STOCK_LIST: "002594,002407,920493,920186,920438,920799,920510"
         run: |
           # 使用 --market-review 参数，告诉程序只执行大盘复盘任务
-          python main.py
+          python main.py 
