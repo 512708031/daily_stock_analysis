@@ -28,7 +28,7 @@ jobs:
           ANSPIRE_API_KEYS: ${{ secrets.ANSPIRE_API_KEYS }}
           FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
           # 如果你在飞书设置了“自定义关键词”，请取消下面这行的注释并填入关键词
-          # FEISHU_WEBHOOK_KEYWORD: ${{ secrets.FEISHU_WEBHOOK_KEYWORD }}
+          FEISHU_WEBHOOK_KEYWORD: ${{ secrets.FEISHU_WEBHOOK_KEYWORD }}
           
           # --- 核心任务配置：只跑大盘复盘 ---
           MARKET_REVIEW_ENABLED: 'true'   # 明确启用大盘复盘功能
