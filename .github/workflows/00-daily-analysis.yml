@@ -33,7 +33,7 @@ jobs:
           # --- 核心任务配置：只跑大盘复盘 ---
           MARKET_REVIEW_ENABLED: 'true'   # 明确启用大盘复盘功能
           MARKET_REVIEW_REGION: 'cn'     # 复盘市场：cn代表A股
-          STOCK_LIST: ""                 # 清空自选股，确保不跑个股分析，只专注于大盘
+          STOCK_LIST: "002594,002407,920493,920186,920438,920799,920510"
         run: |
           # 使用 --market-review 参数，告诉程序只执行大盘复盘任务
-          python main.py --market-review
+          python main.py
